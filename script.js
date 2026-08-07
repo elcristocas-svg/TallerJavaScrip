@@ -1,4 +1,4 @@
-alert("Ejercicios del taller");
+alert("--Ejercicios del taller--");
 
 let sueldo = prompt ("--EJERCICIO 1: CALCULO DE SALARIO --\n\nIngrese sueldo del empleado");
 let salud;
