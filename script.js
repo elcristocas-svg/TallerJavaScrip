@@ -1,4 +1,4 @@
-alert("--Ejercicios Taller Condicionales 2--");
+alert("--Ejercicios Taller Condicionales --");
 
 // Ejercicio 1: Par / Impar y Positivo / Negativo
 {
